@@ -7,9 +7,10 @@ import { IoMdMail } from "react-icons/io";
 import { FaLinkedin } from "react-icons/fa6";
 import usePortfolioDataStore from "~/data/zustand";
 import { useShallow } from "zustand/shallow";
+import { FiGithub } from "react-icons/fi";
 
 function FloatingNavigation() {
-  const { email, linkedIn_account } = usePortfolioDataStore(
+  const { email, linkedIn_account, github_account } = usePortfolioDataStore(
     useShallow((state) => state.user),
   );
 
@@ -42,16 +43,26 @@ function FloatingNavigation() {
       <p className="w-[1px] h-8 bg-accent-1" />
       <a
         href={`mailto:${email}`}
+        target="_blank"
         className="flex gap-2 items-center px-3 py-2 text-[0.75rem] rounded-4xl hover:bg-[#262626] text-text-accent hover:text-text cursor-pointer transition-all duration-300"
       >
         <IoMdMail className="text-[1.25rem]" />
       </a>
       <a
         href={linkedIn_account}
+        target="_blank"
         className="flex gap-2 items-center px-3 py-2 text-[0.75rem] rounded-4xl hover:bg-[#262626] text-text-accent hover:text-text cursor-pointer transition-all duration-300"
       >
         {" "}
         <FaLinkedin className="text-[1.25rem]" />
+      </a>
+      <a
+        href={github_account}
+        target="_blank"
+        className="flex gap-2 items-center px-3 py-2 text-[0.75rem] rounded-4xl hover:bg-[#262626] text-text-accent hover:text-text cursor-pointer transition-all duration-300"
+      >
+        {" "}
+        <FiGithub className="text-[1.25rem]" />
       </a>
     </motion.div>
   );

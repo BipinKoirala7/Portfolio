@@ -18,6 +18,7 @@ export interface User {
   talent_description: string;
   email: string;
   resume: string;
+  github_account: string;
   linkedIn_account: string;
   education: Education[];
   skills: SkillGroup[];

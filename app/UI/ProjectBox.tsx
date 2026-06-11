@@ -1,7 +1,6 @@
 import type { Project } from "~/types";
 import ShowButton from "./ShowButton";
 import { FaGithub } from "react-icons/fa6";
-import { TbPointFilled } from "react-icons/tb";
 import { BsArrowUpRightCircleFill } from "react-icons/bs";
 
 type ProjectBoxT = {

@@ -21,8 +21,18 @@ function AboutSection() {
           people can use it. I love the challenge of building a better system
           design, building server-side logic that powers frontend securely, etc.
           Right now, I am diving deep into API design, Backend security and
-          testing practices.
+          testing practices.{" "}
         </p>
+        <span className="font-semibold font-accent">
+          I have also solved 100+ LeetCode problems.{" "}
+          <a
+            className="underline"
+            href="https://leetcode.com/u/8rB2ePuUKw/"
+            target="_blank"
+          >
+            LeetCode
+          </a>
+        </span>
         <p className="text-description">
           When I'm not coding, you'll find me playing games, football or
           watching movies and series. I am always open for collaborating on
