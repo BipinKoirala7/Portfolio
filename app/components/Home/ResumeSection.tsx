@@ -10,8 +10,8 @@ function ResumeSection() {
       <p className="text-h3 font-bold">
         Check Out my
         <a
-          href=""
-          download={resume}
+          href="https://plwrqthhxlzvzxopfmby.supabase.co/storage/v1/object/sign/Files/Resume_1.pdf?token=eyJraWQiOiJzdG9yYWdlLXVybC1zaWduaW5nLWtleV81OWQ1MmE0Yi1lM2ViLTRmYjQtOTYzOS0wNGUyNDhkNzkyNzYiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJGaWxlcy9SZXN1bWVfMS5wZGYiLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzgxMTY5OTA1LCJleHAiOjE4MTI3MDU5MDV9.b-nyi-4m668svBqDXKfKeQJZDdGuBpHfBaGsRab-xl8"
+          target="_blank"
           className="text-accent-2 border-b-4 border-text-accent-2 px-1 ml-1"
         >
           resume
