@@ -1,13 +1,16 @@
 import { NavLink } from "react-router";
+import { useShallow } from "zustand/shallow";
 import usePortfolioDataStore from "~/data/zustand";
 
 import ProjectBox from "~/UI/ProjectBox";
 
 function ProjectsSection() {
-  const projects = usePortfolioDataStore(state => state.projects.slice(0,2));
+  const projects = usePortfolioDataStore(
+    useShallow((state) => state.projects.slice(0, 2)),
+  );
 
   if (projects == null) {
-    return <div>No Projects to Select from</div>
+    return <div>No Projects to Select from</div>;
   }
 
   return (

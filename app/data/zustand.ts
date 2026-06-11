@@ -1,4 +1,4 @@
-import create from "zustand";
+import { create } from "zustand";
 
 import data from "~/data.json";
 import type { ZustandPortfolioData } from "~/types";

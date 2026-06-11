@@ -1,9 +1,12 @@
 import { FaLinkedin } from "react-icons/fa";
 import { IoMdMail } from "react-icons/io";
+import { useShallow } from "zustand/shallow";
 import usePortfolioDataStore from "~/data/zustand";
 
 function GetInTouchSection() {
-  const { email, linkedIn_account } = usePortfolioDataStore(state => state.user);
+  const { email, linkedIn_account } = usePortfolioDataStore(
+    useShallow((state) => state.user),
+  );
 
   return (
     <div className="min-h-80 flex flex-col gap-4 items-center justify-center">

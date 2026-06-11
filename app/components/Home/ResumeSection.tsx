@@ -1,7 +1,10 @@
+import { useShallow } from "zustand/shallow";
 import usePortfolioDataStore from "~/data/zustand";
 
 function ResumeSection() {
-  const resume = usePortfolioDataStore(state => state.user.resume);
+  const resume = usePortfolioDataStore(
+    useShallow((state) => state.user.resume),
+  );
   return (
     <div className="min-h-50 flex items-center justify-center">
       <p className="text-h3 font-bold">

@@ -1,7 +1,8 @@
+import { useShallow } from "zustand/shallow";
 import usePortfolioDataStore from "~/data/zustand";
 
 function GreetingsSection() {
-  const { name, talent_description } = usePortfolioDataStore(state => state.user);
+  const { name, talent_description } = usePortfolioDataStore(useShallow(state => state.user));
 
   if (name == undefined || name == null) {
     return <div>Loading...</div>

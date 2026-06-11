@@ -6,9 +6,12 @@ import { easeInOut, motion, type ValueTransition } from "motion/react";
 import { IoMdMail } from "react-icons/io";
 import { FaLinkedin } from "react-icons/fa6";
 import usePortfolioDataStore from "~/data/zustand";
+import { useShallow } from "zustand/shallow";
 
 function FloatingNavigation() {
-  const { email, linkedIn_account } = usePortfolioDataStore(state => state.user);
+  const { email, linkedIn_account } = usePortfolioDataStore(
+    useShallow((state) => state.user),
+  );
 
   const transition: ValueTransition = {
     duration: 0.2,
