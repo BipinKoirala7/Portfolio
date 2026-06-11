@@ -29,6 +29,9 @@ export interface Project {
   timeline: string;
   description: string;
   technologies: string[];
+  isFinished: boolean;
+  isDeployed: false;
+  liveUrl: string | undefined;
   codebase: string;
 }
 

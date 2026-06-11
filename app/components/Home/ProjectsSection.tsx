@@ -6,7 +6,7 @@ import ProjectBox from "~/UI/ProjectBox";
 
 function ProjectsSection() {
   const projects = usePortfolioDataStore(
-    useShallow((state) => state.projects.slice(0, 2)),
+    useShallow((state) => state.projects.slice(0, 4)),
   );
 
   if (projects == null) {
