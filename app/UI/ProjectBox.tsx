@@ -12,7 +12,7 @@ function ProjectBox(props: ProjectBoxT) {
   return (
     <div
       key={project.id}
-      className="w-fit flex flex-col justify-between gap-2 border-[1px] border-accent-1 p-3 rounded-2xl hover:bg-primary hover:border-primary cursor-pointer transition duration-300"
+      className="w-fit flex flex-col justify-between gap-2 border- border-accent-1 p-3 rounded-2xl hover:bg-primary hover:border-primary cursor-pointer transition duration-300"
     >
       <div className="flex items-center justify-between">
         <p className="text-h3 font-accent">{project.title}</p>

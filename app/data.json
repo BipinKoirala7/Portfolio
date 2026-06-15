@@ -87,8 +87,8 @@
         "React.js / Next.js"
       ],
       "isFinished": false,
-      "isDeployed": false,
-      "liveUrl": null,
+      "isDeployed": true,
+      "liveUrl": "https://e-commerce-nine-tau-45.vercel.app/",
       "codebase": "https://github.com/BipinKoirala7/E-commerce"
     },
     {
