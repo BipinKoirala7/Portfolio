@@ -112,6 +112,17 @@
       "codebase": "https://github.com/BipinKoirala7/Task-Manager"
     },
     {
+      "id": "b032a202-6e3a-11f1-9ecb-325096b39f47",
+      "title": "LedgerEMI",
+      "timeline": "Jun 2026",
+      "description": "An EMI/loan calculator with a full month-by-month amortization schedule and a prepayment simulator — I've looked at loan EMIs before and always wished I could see what paying extra each month would actually do to the payoff date and total interest, not just the basic EMI number.",
+      "technologies": ["React.js", "TypeScript", "Vite", "Recharts", "CSS"],
+      "isFinished": true,
+      "isDeployed": true,
+      "liveUrl": "https://emi-calculator-lemon-beta.vercel.app/",
+      "codebase": "https://github.com/BipinKoirala7/LedgerEMI"
+    },
+    {
       "id": "94e2fdb1-360a-49ab-8522-b0c81f8f9ae1",
       "title": "Portfolio",
       "timeline": "April 2025",
