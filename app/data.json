@@ -19,24 +19,53 @@
     ],
     "skills": [
       {
-        "title": "Languages",
-        "skills": ["JavaScript", "TypeScript", "Java"]
+        "title": "Java / Spring Ecosystem",
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "Spring Cloud",
+          "Spring Security",
+          "Hibernate / Spring Data JPA",
+          "Open Feign & Netflix Eureka"
+        ]
       },
       {
-        "title": "Backend",
-        "skills": ["Node.js/Express", "Spring Boot"]
+        "title": "JavaScript / TypeScript Ecosystem",
+        "skills": ["Node.js/Express", "Zod", "Drizzle ORM", "BullMQ"]
       },
       {
-        "title": "Frontend",
-        "skills": ["React.js", "Next.js", "React Router v7"]
+        "title": "Frontend Development",
+        "skills": [
+          "React.js",
+          "Next.js",
+          "React Router Framework",
+          "Redux",
+          "Zustand",
+          "Tailwind CSS",
+          "Shadcn UI"
+        ]
+      },
+      {
+        "title": "Testing",
+        "skills": ["JUnit & Mockito", "Vitest", "Supertest", "Testcontainers"]
+      },
+      {
+        "title": "APIs & Integrations",
+        "skills": ["OpenAPI / Swagger", "JWT", "OAuth2", "Redis", "Stripe"]
       },
       {
         "title": "Databases",
         "skills": ["PostgreSQL", "MySQL", "Mongo DB"]
       },
       {
-        "title": "Infrastructure & Tooling",
-        "skills": ["Docker", "RabbitMQ", "Git / GitHub"]
+        "title": "DevOps & Cloud",
+        "skills": [
+          "Docker",
+          "Docker Compose",
+          "GitHub Actions",
+          "Render",
+          "Git / GitHub"
+        ]
       }
     ]
   },
@@ -51,7 +80,7 @@
         "Zod",
         "JWT",
         "JavaScript / Typescript",
-        "React Router v7",
+        "React Router Framework",
         "Tailwind CSS",
         "Shadcn UI",
         "Redis",
@@ -127,7 +156,7 @@
       "title": "Portfolio",
       "timeline": "April 2025",
       "description": "It is my simple portfolio. You are seeing this in my portfolio. My Portfolio is my online presence for anybody to connect, know and contact me.",
-      "technologies": ["React.js", "React Router v7", "Tailwind CSS"],
+      "technologies": ["React.js", "React Router Framework", "Tailwind CSS"],
       "isFinished": true,
       "isDeployed": true,
       "liveUrl": "https://bipin-koirala.com.np",

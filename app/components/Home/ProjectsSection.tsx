@@ -20,7 +20,7 @@ function ProjectsSection() {
       </p>
       <p className="text-description text-paragraph">
         I love building projects whether it is a simple websites or complex we
-        apps. These are few of my favourites.
+        apps. These are few of my favorites.
       </p>
       <div className="grid grid-cols-2 gap-2">
         {projects.map((project) => (
