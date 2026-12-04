@@ -1,6 +1,10 @@
 import type { CSSProperties } from "react";
 import "@/app/LoadingSvg.css";
 
+type LoadingSvgPropsT = {
+  gap: number;
+};
+
 const letters = [
   "M78 0V-1760H555Q747 -1760 834.5 -1666.5Q922 -1573 922 -1358V-1281Q922 -1157 877.5 -1080.0Q833 -1003 742 -979Q861 -949 901.5 -838.5Q942 -728 942 -569Q942 -398 910.0 -270.0Q878 -142 794.0 -71.0Q710 0 555 0ZM422 -1097H494Q543 -1097 557.0 -1135.0Q571 -1173 571 -1226V-1403Q571 -1488 496 -1488H422ZM457 -310Q594 -310 594 -440V-660Q594 -735 571.5 -778.5Q549 -822 487 -822H422V-312Q444 -310 457 -310Z", // B
   "M1062 0V-1760H1402V0Z", // I
@@ -16,7 +20,7 @@ const letters = [
   "M9856 0 10026 -1760H10623L10790 0H10457L10432 -284H10220L10198 0ZM10245 -565H10405L10328 -1460H10312Z", // A
 ];
 
-const LoadingSvg = () => (
+const LoadingSvg = ({ gap = 0.1 }: LoadingSvgPropsT) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     viewBox="-222 -2076 11312 2392"
@@ -25,17 +29,29 @@ const LoadingSvg = () => (
     overflow="visible"
     role="img"
     aria-label="BIPIN KOIRALA"
+    style={{ "--gap": `${gap}s` } as CSSProperties}
   >
     <rect x={-222} y={-2076} width={11312} height={2392} fill="#171614" />
     {letters.map((d, i) => (
-      <g key={i} className="letter" style={{ "--i": i } as CSSProperties}>
+      <g
+        key={i}
+        className="letter"
+        style={{ "--i": i } as CSSProperties}
+      >
         <clipPath id={`clip-${i}`}>
           <path d={d} />
         </clipPath>
         <g clipPath={`url(#clip-${i})`}>
-          <rect className="fill" x={-222} y={-1776} width={11312} height={1792} fill="#E9DFD0" />
+          <rect
+            className="fill"
+            x={-222}
+            y={-1776}
+            width={11312}
+            height={1792}
+            data-last={i === letters.length - 1 || undefined}
+          />
         </g>
-        <path d={d} fill="none" stroke="#E9DFD0" strokeWidth={16} />
+        <path d={d} fill="none" strokeWidth={16} className="stroke-foreground" />
       </g>
     ))}
   </svg>
