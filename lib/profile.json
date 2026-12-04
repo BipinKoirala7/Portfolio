@@ -1,0 +1,92 @@
+{
+  "user": {
+    "name": "Bipin Koirala",
+    "talent_description": "Node.js/Spring Boot | Full Stack Developer",
+    "email": "bipinkoirala2061@gmail.com",
+    "github_account": "https://www.github.com/BipinKoirala7",
+    "linkedIn_account": "https://www.linkedin.com/in/bipin-koirala-6b616636a/",
+    "resume": "./resume.pdf",
+    "education": [
+      {
+        "id": "956bcda2-9210-474b-b9ce-ea5e99c6cb41",
+        "college_image": "./informatics-logo.webp",
+        "name": "Informatics College Pokhara",
+        "course": "Bachelor in Information Technology",
+        "website": "https://www.icp.edu.np",
+        "start_date": "2024",
+        "end_date": "2027"
+      }
+    ],
+    "skills": [
+      {
+        "title": "Java / Spring Ecosystem",
+        "skills": [
+          "Java",
+          "Spring Boot",
+          "Spring Cloud",
+          "Spring Security",
+          "Hibernate / Spring Data JPA",
+          "Open Feign & Netflix Eureka"
+        ]
+      },
+      {
+        "title": "JavaScript / TypeScript Ecosystem",
+        "skills": [
+          "Node.js/Express",
+          "Zod",
+          "Drizzle ORM",
+          "BullMQ"
+        ]
+      },
+      {
+        "title": "Frontend Development",
+        "skills": [
+          "React.js",
+          "Next.js",
+          "React Router Framework",
+          "Redux",
+          "Zustand",
+          "Tailwind CSS",
+          "Shadcn UI"
+        ]
+      },
+      {
+        "title": "Testing",
+        "skills": [
+          "JUnit & Mockito",
+          "Vitest",
+          "Supertest",
+          "Testcontainers"
+        ]
+      },
+      {
+        "title": "APIs & Integrations",
+        "skills": [
+          "OpenAPI / Swagger",
+          "JWT",
+          "OAuth2",
+          "Redis",
+          "Stripe"
+        ]
+      },
+      {
+        "title": "Databases",
+        "skills": [
+          "PostgreSQL",
+          "MySQL",
+          "Mongo DB"
+        ]
+      },
+      {
+        "title": "DevOps & Cloud",
+        "skills": [
+          "Docker",
+          "Docker Compose",
+          "GitHub Actions",
+          "Render",
+          "Git / GitHub"
+        ]
+      }
+    ]
+  }
+}

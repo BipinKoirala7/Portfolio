@@ -1,0 +1,117 @@
+[
+  {
+    "id": "33b8c3a5-65ea-41a2-82d9-22ceb522bbb6",
+    "title": "ClickMap",
+    "timeline": "Jun 2026",
+    "description": "URL shortener with a Redis-cached redirect path, async click analytics pipeline, and per-user usage tiers. Built with Node.js, PostgreSQL, and BullMQ. It is the next level production grade version of URL Shortener.",
+    "technologies": [
+      "Node.js / Express.js",
+      "Zod",
+      "JWT",
+      "JavaScript / Typescript",
+      "React Router Framework",
+      "Tailwind CSS",
+      "Shadcn UI",
+      "Redis",
+      "Drizzle ORM",
+      "PostgreSQL",
+      "Supabase"
+    ],
+    "isFinished": false,
+    "isDeployed": false,
+    "liveUrl": null,
+    "codebase": "https://github.com/BipinKoirala7/ClickMap"
+  },
+  {
+    "id": "264cf3c9-ea4c-4c80-931d-08d40db26cec",
+    "title": "E-commerce",
+    "timeline": "Dec 2025",
+    "description": "Engineered a scalable microservices-based e-commerce platform with Spring Cloud, PostgreSQL, and Next.js. Designed API gateway, service discovery, centralized configuration, distributed tracing, and secure inter-service communication.",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "Spring Cloud",
+      "Spring Security",
+      "Hibernate / Spring Data JPA",
+      "Open Feign",
+      "Netflix Eureka",
+      "Microservices",
+      "OAuth",
+      "JWT",
+      "Stripe",
+      "React.js / Next.js"
+    ],
+    "isFinished": false,
+    "isDeployed": true,
+    "liveUrl": "https://e-commerce-nine-tau-45.vercel.app/",
+    "codebase": "https://github.com/BipinKoirala7/E-commerce"
+  },
+  {
+    "id": "a0efc274-6c2d-4aff-bdfc-1850a6e9edfe",
+    "title": "Task Manager",
+    "timeline": "Jan 2025",
+    "description": "Task Manager with JWT-authenticated REST API, per-user task CRUD, middleware validation and token utilities, Redux-backed React frontend, and TypeScript throughout — built with Node.js, Express, TypeScript, and MongoDB (Mongoose), plus Vite and Tailwind for the client.",
+    "technologies": [
+      "Node.js / Express.js",
+      "JWT",
+      "Mongoose",
+      "Mongo DB",
+      "JavaScript / Typescript",
+      "Redux",
+      "React.js",
+      "Tailwind CSS"
+    ],
+    "isFinished": true,
+    "isDeployed": true,
+    "liveUrl": "https://managetask1.netlify.app",
+    "codebase": "https://github.com/BipinKoirala7/Task-Manager"
+  },
+  {
+    "id": "b032a202-6e3a-11f1-9ecb-325096b39f47",
+    "title": "LedgerEMI",
+    "timeline": "Jun 2026",
+    "description": "An EMI/loan calculator with a full month-by-month amortization schedule and a prepayment simulator — I've looked at loan EMIs before and always wished I could see what paying extra each month would actually do to the payoff date and total interest, not just the basic EMI number.",
+    "technologies": [
+      "React.js",
+      "TypeScript",
+      "Vite",
+      "Recharts",
+      "CSS"
+    ],
+    "isFinished": true,
+    "isDeployed": true,
+    "liveUrl": "https://emi-calculator-lemon-beta.vercel.app/",
+    "codebase": "https://github.com/BipinKoirala7/LedgerEMI"
+  },
+  {
+    "id": "94e2fdb1-360a-49ab-8522-b0c81f8f9ae1",
+    "title": "Portfolio",
+    "timeline": "April 2025",
+    "description": "It is my simple portfolio. You are seeing this in my portfolio. My Portfolio is my online presence for anybody to connect, know and contact me.",
+    "technologies": [
+      "React.js",
+      "React Router Framework",
+      "Tailwind CSS"
+    ],
+    "isFinished": true,
+    "isDeployed": true,
+    "liveUrl": "https://bipin-koirala.com.np",
+    "codebase": "https://github.com/BipinKoirala7/Portfolio"
+  },
+  {
+    "id": "ace160c2-35db-49d9-99cd-39f9ddc848fd",
+    "title": "URL Shortener",
+    "timeline": "Nov 2025",
+    "description": "URL shortener with custom alias support, MongoDB-backed link storage, and instant redirect routing. Built with Node.js, Express, React, MongoDB, and Chakra UI.",
+    "technologies": [
+      "Node.js / Express.js",
+      "Mongo DB",
+      "Chakra UI",
+      "React.js"
+    ],
+    "isFinished": true,
+    "isDeployed": false,
+    "liveUrl": null,
+    "codebase": "https://github.com/BipinKoirala7/Url-Shortener"
+  }
+]
