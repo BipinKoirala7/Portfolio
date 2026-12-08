@@ -24,20 +24,19 @@ const LoadingSvg = ({ gap = 0.1 }: LoadingSvgPropsT) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     viewBox="-222 -2076 11312 2392"
-    width={1200}
-    height={254}
+    width="100%"
+    height="auto"
+    preserveAspectRatio="xMidYMid meet"
     overflow="visible"
     role="img"
     aria-label="BIPIN KOIRALA"
-    style={{ "--gap": `${gap}s` } as CSSProperties}
+    style={
+      { "--gap": `${gap}s`, maxWidth: 1200, display: "block" } as CSSProperties
+    }
   >
     <rect x={-222} y={-2076} width={11312} height={2392} fill="#171614" />
     {letters.map((d, i) => (
-      <g
-        key={i}
-        className="letter"
-        style={{ "--i": i } as CSSProperties}
-      >
+      <g key={i} className="letter" style={{ "--i": i } as CSSProperties}>
         <clipPath id={`clip-${i}`}>
           <path d={d} />
         </clipPath>
@@ -51,7 +50,12 @@ const LoadingSvg = ({ gap = 0.1 }: LoadingSvgPropsT) => (
             data-last={i === letters.length - 1 || undefined}
           />
         </g>
-        <path d={d} fill="none" strokeWidth={16} className="stroke-foreground" />
+        <path
+          d={d}
+          fill="none"
+          strokeWidth={16}
+          className="stroke-foreground"
+        />
       </g>
     ))}
   </svg>

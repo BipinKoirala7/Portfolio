@@ -1,7 +1,9 @@
 // User
 export interface User {
   name: string;
+  description: string[];
   talent_description: string;
+  short_description: string;
   email: string;
   github_account: string;
   linkedIn_account: string;
